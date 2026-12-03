@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "project": {
-    "name": "Meu App",
-    "slug": "vibe-app",
-    "area": "geral"
+    "name": "Teste Federation",
+    "slug": "vs-fed-ca35",
+    "area": "e2e-backend"
   },
   "apps": {
-    "dev": "vibe-app-dev",
-    "staging": "vibe-app-stg",
-    "prod": "vibe-app"
+    "dev": "vs-fed-ca35-dev",
+    "staging": "vs-fed-ca35-stg",
+    "prod": "vs-fed-ca35"
   },
   "style": {
     "theme": "databricks",
